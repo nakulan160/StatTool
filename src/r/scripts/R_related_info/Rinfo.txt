@@ -1,0 +1,19 @@
+Portable R
+-----------
+Billhuber's web page "https://portableapps.com/node/32898" contains info on
+portable version of R.
+
+From this site, We can download the application R portable : R portable 4.1.1
+
+According to this software description, "R portable configures R to work with the PortableApps framework,so that R can be ran from a thumb drive or portable hard drive without leaving artifacts on the computer".
+
+--------------------------------------------------------------
+
+Regarding commercial use of R, read the opensource terms here:
+
+  "https://opensource.org/docs/definition.html"
+
+This is downloaded and kept as a pdf document 
+"The_Open_Source_Definition_Annotated_Open Source Initiative.pdf"
+
+-------------------------------------------------------------------

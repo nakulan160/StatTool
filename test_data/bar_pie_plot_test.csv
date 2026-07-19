@@ -1,0 +1,17 @@
+sample,category,group,value
+S01,A,Control,10
+S02,A,Control,12
+S03,A,Treated,18
+S04,A,Treated,20
+S05,B,Control,8
+S06,B,Control,9
+S07,B,Treated,15
+S08,B,Treated,16
+S09,C,Control,5
+S10,C,Control,7
+S11,C,Treated,11
+S12,C,Treated,13
+S13,D,Control,0
+S14,D,Treated,4
+S15,E,Control,
+S16,E,Treated,6

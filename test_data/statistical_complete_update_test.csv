@@ -1,0 +1,9 @@
+id,group,category,x,y,z
+S1,A,Low,1,2,4
+S2,A,High,2,3,5
+S3,B,Low,3,5,7
+S4,B,High,4,7,8
+S5,A,Low,5,8,10
+S6,B,High,6,10,12
+S7,A,Low,7,11,14
+S8,B,High,8,13,15

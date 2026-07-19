@@ -1,0 +1,6 @@
+if (!requireNamespace("dplyr", quietly=TRUE)) stop("The dplyr package is required.")
+library(dplyr)
+source("/home/ibab/Downloads/MROP/stattool_vec_copy_nakulan/Rscripts_tempFiles/my_R_utilities.r")
+df <- read.csv(file="/home/ibab/Downloads/MROP/stattool_vec_copy_nakulan/Rscripts_tempFiles/temp_table.csv", header=TRUE, check.names=FALSE, stringsAsFactors=FALSE)
+grouped_dat <- df %>% group_by(across(all_of(c("gene_name", "chromosome")))) %>% summarise(summary=arithmetic_mean(.data[["control6"]]), .groups="drop")
+write.csv(grouped_dat, file="/home/ibab/Downloads/MROP/stattool_vec_copy_nakulan/Rscripts_tempFiles/filtered_outfile.csv", row.names=FALSE, na="")

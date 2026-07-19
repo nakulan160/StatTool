@@ -1,0 +1,64 @@
+STATTOOL COMPLETE UPDATE - CHANGED FILES
+========================================
+
+BASELINE
+    stattool_vec_copy_nakulan_final_15_changes
+
+ADDED
+    actions/MissingValuesGUI.java
+    actions/MissingValuesProcessor.java
+    plotter/addMeanComparisonComponents.java
+    test_data/missing_values_test.csv
+    test_data/statistical_complete_update_test.csv
+
+MODIFIED
+    maingui.java
+    actions/setTableProperties.java
+    main_sources.txt
+    gui/ColumnTypeInspector.java
+    gui/ParameterHelp.java
+    gui/PlotResultDialog.java
+    plotter/Rplots.java
+    plotter/AdvancedPlotDialog.java
+    plotter/addXYplotComponents.java
+    plotter/addHistogramComponents.java
+    statistics/StatisticalTestsGUI.java
+    statistics/StatisticalResultDialog.java
+
+NOT REWRITTEN FOR THIS UPDATE
+    datatable/*
+    existing actions other than the two new missing-value classes
+    statistics/BasicStat.java
+    statistics/FilterData.java
+    statistics/PearsonCorrelation.java
+    statistics/TTest.java
+    plotter/addBarPlotComponents.java
+    plotter/addPieChartComponents.java
+    plotter/addBoxPlotComponents.java
+    plotter/addDensityPlotComponents.java
+    plotter/addQQPlotComponents.java
+    plotter/addHeatmapComponents.java
+    plotter/PlotCanvasSession.java
+
+JULY 2026 CORRECTIONS
+    - Main table opens in Normal selection mode and can return to Normal after
+      row/column selection.
+    - One-way/Welch ANOVA report valid F, numerator df, denominator df and
+      p-value; invalid one-observation-per-group designs are rejected.
+    - Correlation summaries report Pearson r, Spearman rho or Kendall tau.
+    - Recommended Settings was removed from statistical-test dialogs.
+    - Histogram plot-type switching no longer leaves overlapping controls.
+    - The separate mean-comparison plot was removed from the menu; box plots
+      now include mean +/- SD and Min/Q1/Median/Mean/Q3/Max/SD.
+    - Heatmap no longer removes or imputes missing values; it reports a clear
+      error and requires the user to handle missing data first.
+
+ADDITIONAL JULY 2026 R-PACKAGE IMPUTATION CHANGE
+    - actions/MissingValuesGUI.java
+      Updated the labels to show that MICE and KNN use R packages.
+
+    - actions/MissingValuesProcessor.java
+      Removed the Java-only MICE-style and KNN implementation path.
+      Added an Rscript-based path that writes a temporary CSV, calls the
+      official R package mice for PMM or VIM for kNN, then reads the imputed
+      values back into the new Stattool table.

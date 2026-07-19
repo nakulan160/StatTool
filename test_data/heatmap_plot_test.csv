@@ -1,0 +1,11 @@
+sample,condition,geneA,geneB,geneC,geneD,geneE
+S01,Control,2.1,8.2,4.5,7.1,1.2
+S02,Control,2.4,7.9,4.8,6.8,1.4
+S03,Control,2.0,8.5,4.2,7.4,1.1
+S04,Control,2.7,7.6,5.0,6.5,1.6
+S05,Treated,7.9,2.3,6.8,2.1,8.0
+S06,Treated,8.2,2.0,7.1,1.8,8.4
+S07,Treated,7.6,2.6,6.5,2.4,7.7
+S08,Treated,8.5,1.8,7.4,1.6,8.7
+S09,Treated,8.0,,7.0,2.0,8.2
+S10,Control,2.3,8.0,,6.9,1.3

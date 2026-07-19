@@ -1,0 +1,11 @@
+feature_name,value,group
+h3.3_gene_body_ct0,12,Control
+h3.3_promoters_ct0,15,Control
+h3k27ac_promoters_ct0,21,Treated
+h3k36me3_gene_body_ct0,18,Treated
+rnap2_gene_body_ct0,24,Control
+h3.3_gene_body_ct0,14,Treated
+h3.3_promoters_ct0,17,Treated
+h3k27ac_promoters_ct0,20,Control
+h3k36me3_gene_body_ct0,19,Control
+rnap2_gene_body_ct0,25,Treated

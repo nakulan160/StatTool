@@ -1,0 +1,13 @@
+id,group,treatment,before,after,x,y,category1,category2,binary_outcome
+1,A,Control,10,12,1,2,Low,Yes,0
+2,A,Control,11,13,2,4,Low,No,0
+3,A,Treated,12,16,3,5,Medium,Yes,1
+4,A,Treated,13,17,4,8,Medium,Yes,1
+5,B,Control,14,15,5,9,High,No,0
+6,B,Control,15,16,6,12,High,No,0
+7,B,Treated,16,21,7,13,Low,Yes,1
+8,B,Treated,17,22,8,16,Medium,No,1
+9,C,Control,18,19,9,17,High,Yes,0
+10,C,Treated,19,25,10,20,Low,Yes,1
+11,C,Treated,20,26,11,21,Medium,No,1
+12,C,Control,21,22,12,24,High,No,0

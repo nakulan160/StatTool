@@ -1,0 +1,6 @@
+sample_id,age,expression,treatment,all_missing
+S1,20,1.5,Control,
+S2,NA,2.5,Treatment,
+S3,40,N/A,,
+,50,4.5,Control,
+S5,60,NaN,Treatment,
